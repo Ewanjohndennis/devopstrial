@@ -1,0 +1,6 @@
+# Module 2
+fastapi
+uvicorn
+httpx
+apscheduler
+pydantic

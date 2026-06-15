@@ -1,0 +1,5 @@
+# Module 3
+fastapi
+uvicorn
+httpx
+pydantic
